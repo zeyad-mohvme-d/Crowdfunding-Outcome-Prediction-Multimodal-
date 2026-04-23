@@ -1,0 +1,20 @@
+column_name,type,description
+project_id,string,Unique project identifier
+title,text,Campaign title
+blurb,text,Short campaign description
+category_main,category,Top-level category
+category_sub,category,Subcategory
+country,category,Project country
+currency,category,Currency of the original campaign
+goal_usd,float,Funding goal converted to USD
+duration_days,int,Campaign duration in days
+launch_month,int,Month of campaign launch
+launch_weekday,int,Weekday of campaign launch (0=Mon)
+launch_hour_local,int,Local launch hour
+creator_num_prior_projects,int,Number of prior projects for the same creator
+creator_prior_success_rate,float,Historical success rate of the creator before this project
+num_reward_tiers,int,Number of reward tiers
+has_video,binary,Whether the campaign has a video
+description_length,int,Length of blurb in characters
+image_path,string,Relative path to the project image inside images.zip
+target_band,int,"Ordinal target class: 0(<0.25),1([0.25,0.75)),2([0.75,1.0)),3([1.0,2.0)),4(>=2.0)"
